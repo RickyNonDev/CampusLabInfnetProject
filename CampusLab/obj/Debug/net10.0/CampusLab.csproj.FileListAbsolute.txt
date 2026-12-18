@@ -1,0 +1,16 @@
+C:\Users\Alisson\CampusLabs\CampusLab\bin\Debug\net10.0\CampusLab.exe
+C:\Users\Alisson\CampusLabs\CampusLab\bin\Debug\net10.0\CampusLab.deps.json
+C:\Users\Alisson\CampusLabs\CampusLab\bin\Debug\net10.0\CampusLab.runtimeconfig.json
+C:\Users\Alisson\CampusLabs\CampusLab\bin\Debug\net10.0\CampusLab.dll
+C:\Users\Alisson\CampusLabs\CampusLab\bin\Debug\net10.0\CampusLab.pdb
+C:\Users\Alisson\CampusLabs\CampusLab\obj\Debug\net10.0\CampusLab.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Alisson\CampusLabs\CampusLab\obj\Debug\net10.0\CampusLab.AssemblyInfoInputs.cache
+C:\Users\Alisson\CampusLabs\CampusLab\obj\Debug\net10.0\CampusLab.AssemblyInfo.cs
+C:\Users\Alisson\CampusLabs\CampusLab\obj\Debug\net10.0\CampusLab.csproj.CoreCompileInputs.cache
+C:\Users\Alisson\CampusLabs\CampusLab\obj\Debug\net10.0\CampusLab.dll
+C:\Users\Alisson\CampusLabs\CampusLab\obj\Debug\net10.0\refint\CampusLab.dll
+C:\Users\Alisson\CampusLabs\CampusLab\obj\Debug\net10.0\CampusLab.pdb
+C:\Users\Alisson\CampusLabs\CampusLab\obj\Debug\net10.0\CampusLab.genruntimeconfig.cache
+C:\Users\Alisson\CampusLabs\CampusLab\obj\Debug\net10.0\ref\CampusLab.dll
+C:\Users\Alisson\CampusLabs\CampusLab\bin\Debug\net10.0\CampusLab.runtimeconfig.dev.json
+C:\Users\Alisson\CampusLabs\CampusLab\obj\Debug\net10.0\CampusLab.csproj.Up2Date
